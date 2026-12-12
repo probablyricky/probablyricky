@@ -7,13 +7,14 @@ I build games, automation experiments, and developer tooling in collaboration wi
 **Games**
 - **[n64-mon](https://github.com/probablyricky/n64-mon)** — browser-based, low-poly creature-collecting RPG styled after N64-era games. Procedural 3D models, chiptune audio, zero build step.
 - **sunnyvale-game** — Godot 4 driving/walking technical slice streaming real OpenStreetMap data.
-- **ToiletGame** — PS1-style Backrooms maze survival game with procedural audio. Yes, really.
+- **[The Bathrooms](https://github.com/probablyricky/the-bathrooms)** — PS1-style procedural maze-survival game about finding a working toilet before bladder pressure, stamina, items, and creatures end the run.
 
 **AI & automation**
 - **gta6-remote-play-ai** — autonomous vision-based agent that plays GTA over PlayStation Remote Play: object detection, OCR HUD parsing, virtual controller input.
 - **devin-cost-optimizer** — toolkit for cost-efficient AI coding agent usage: prompt planning, repo efficiency scanning, spend tracking.
 
 **Tooling**
+- **[Spoolie](https://github.com/probablyricky/spool-for-plex)** — local-first, spoiler-safe second screen for Plex and Jellyfin: local QR phone setup, subtitle catch-up, library actor lookup, and Letterboxd CSV export.
 - **[pre-ship-check](https://github.com/probablyricky/pre-ship-check)** — security-first launch gate for solo builders: static audit + plain-English checklist before deploying or making repos public.
 
 ## How I work
