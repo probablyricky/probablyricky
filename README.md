@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Ricky
 
-<!--
-**probablyricky/probablyricky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build games, automation experiments, and developer tooling — most of it written in collaboration with AI coding agents, which is itself part of the experiment.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Games**
+- **[n64-mon](https://github.com/probablyricky/n64-mon)** — browser-based, low-poly creature-collecting RPG styled after N64-era games. Procedural 3D models, chiptune audio, zero build step.
+- **sunnyvale-game** — Godot 4 driving/walking technical slice streaming real OpenStreetMap data.
+- **ToiletGame** — PS1-style Backrooms maze survival game with procedural audio. Yes, really.
+
+**AI & automation**
+- **gta6-remote-play-ai** — autonomous vision-based agent that plays GTA over PlayStation Remote Play: object detection, OCR HUD parsing, virtual controller input.
+- **devin-cost-optimizer** — toolkit for cost-efficient AI coding agent usage: prompt planning, repo efficiency scanning, spend tracking.
+
+**Tooling**
+- **[pre-ship-check](https://github.com/probablyricky/pre-ship-check)** — security-first launch gate for solo builders: static audit + plain-English checklist before deploying or making repos public.
+
+## How I work
+
+Most of these projects are built with AI coding agents (Devin, and others) — I write the specs, review the diffs, and steer. I'm interested in what a single person can ship when the bottleneck is judgment rather than typing.
+
+## Elsewhere
+
+Open to collaboration on odd, interesting projects — especially games, AI agents, and the intersection of the two.
