@@ -1,6 +1,6 @@
 # Hi, I'm Ricky
 
-I build games, automation experiments, and developer tooling — most of it written in collaboration with AI coding agents, which is itself part of the experiment.
+I build games, automation experiments, and developer tooling in collaboration with AI coding agents — which is itself part of the experiment. Everything public here is **made by Ricky and Devin**.
 
 ## What I work on
 
