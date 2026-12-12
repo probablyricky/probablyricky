@@ -23,3 +23,7 @@ Most of these projects are built with AI coding agents (Devin) — I write the s
 ## Elsewhere
 
 Open to collaboration on odd, interesting projects — especially games, AI agents, and the intersection of the two.
+
+---
+
+Everything here is free. If something I built made your day a little better, you can leave an optional tip on [Ko-fi](https://ko-fi.com/probablyricky).
