@@ -18,7 +18,7 @@ I build games, automation experiments, and developer tooling in collaboration wi
 
 ## How I work
 
-Most of these projects are built with AI coding agents (Devin, and others) — I write the specs, review the diffs, and steer. I'm interested in what a single person can ship when the bottleneck is judgment rather than typing.
+Most of these projects are built with AI coding agents (Devin) — I write the specs, review the diffs, and steer. I'm interested in what a single person can ship when the bottleneck is judgment rather than typing.
 
 ## Elsewhere
 
