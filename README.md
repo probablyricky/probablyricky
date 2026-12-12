@@ -10,7 +10,7 @@ I build games, automation experiments, and developer tooling in collaboration wi
 - **[The Bathrooms](https://github.com/probablyricky/the-bathrooms)** — PS1-style procedural maze-survival game about finding a working toilet before bladder pressure, stamina, items, and creatures end the run.
 
 **AI & automation**
-- **gta6-remote-play-ai** — autonomous vision-based agent that plays GTA over PlayStation Remote Play: object detection, OCR HUD parsing, virtual controller input.
+- **gta6-remote-play-ai** — autonomous vision-based agent that plays GTA over PlayStation Remote Play: object detection, OCR HUD parsing, virtual controller input. **coming soon**
 - **devin-cost-optimizer** — toolkit for cost-efficient AI coding agent usage: prompt planning, repo efficiency scanning, spend tracking.
 
 **Tooling**
